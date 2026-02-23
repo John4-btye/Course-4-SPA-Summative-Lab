@@ -1,0 +1,101 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: gray;
+}
+
+.app-container {
+  max-width: 1125px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.header {
+  text-align: center;
+  background: white;
+  padding: 15px;
+  border: 1px solid black;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin-top: 15px;
+  border: 1px solid black;
+}
+
+input, textarea {
+  width: 98.5%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border: 1px solid black;
+}
+
+button {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    background 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.35);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
+
+.project-card {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+}
+
+.project-icon {
+  border: 1px solid black;
+  padding: 10px;
+}
+
+.delete-button {
+  background: transparent;
+  border: 1px solid black;
+  border-radius: 6px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: bold; 
+  cursor: pointer;
+  color: #6b7280;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.15s ease,
+    border-color 0.2s ease;
+}
+
+.delete-button:hover {
+  background-color: #dc2626; 
+  color: #d1d5db;
+  border-color: #dc2626;
+  transform: scale(1.05);
+}
+
+.delete-button:active {
+  transform: scale(0.98);
+}
